@@ -1,0 +1,74 @@
+[
+  [
+    "How do I submit my tasks?|submission form|turn in projects",
+    "Finish your projects and upload the source code to GitHub. Record a walkthrough, share it on LinkedIn with the repository link, then use the submission form from your batch email or official WhatsApp group. Follow your track’s instructions."
+  ],
+  [
+    "How do I upload code to GitHub?|create repository|push project github",
+    "1. Create a GitHub repository named CodeAlpha_ProjectName, replacing ProjectName with your project name.\n2. Choose Add file → Upload files. Include your source files and README. Exclude passwords, .env and node_modules.\n3. Commit the changes and check the repository link before sharing."
+  ],
+  [
+    "How do I get my certificate?|certificate eligibility|completion certificate",
+    "Check the completion criteria in your assignment, submit the required work through your official form and keep the confirmation. Only CodeAlpha can confirm eligibility or issue a certificate."
+  ],
+  [
+    "What should my LinkedIn post include?|project video|demo recording",
+    "Show the problem, demonstrate one complete example and explain the main code decisions. Include the GitHub link and follow your batch’s tagging instructions. Hide personal information and keys."
+  ],
+  [
+    "How many tasks must I complete?|minimum projects|task count",
+    "Check your track’s assignment sheet. For example, the AI Task 2 brief used for this demo says to complete two or three of four tasks. Other batches may differ."
+  ],
+  [
+    "What is AI task 2?|faq chatbot",
+    "Collect questions and answers, clean and tokenize text, match questions by similarity and show the best answer. Try both a paraphrase and an unrelated question."
+  ],
+  [
+    "What is AI task 1?|translation tool",
+    "Build a translation tool with text input, language selection and a translated result. Check the assigned sheet for optional features."
+  ],
+  [
+    "What is AI task 3?|music generation",
+    "The AI brief describes generating music from a dataset. Start by checking the required format and choosing music you have permission to use."
+  ],
+  [
+    "What is AI task 4?|object detection tracking",
+    "The AI brief covers detecting and tracking objects in video. Show labels and track the same objects across frames."
+  ],
+  [
+    "Where are my assigned tasks?|find assignment sheet",
+    "Search your inbox for “Your CodeAlpha Internship Tasks Have Been Assigned”. Open the shared folder and select the PDF for your track."
+  ],
+  [
+    "How do I contact support?|change domain|switch track|offer letter missing",
+    "Use the contact details on codealpha.tech or reply to your official internship email. Explain the issue and your track. Keep personal details out of public chats."
+  ],
+  [
+    "How do I write a README?|project documentation",
+    "Include the goal, features, setup commands, example inputs, screenshots and limitations. List environment variable names without their secret values."
+  ],
+  [
+    "How do I choose a project?|beginner easy task",
+    "Read your track’s task list. Pick a project with one clear input and output that you can demonstrate and explain. Build the required features before extras."
+  ],
+  [
+    "How do I debug my code?|fix error",
+    "Read the first relevant error, isolate a small failing example and compare expected and actual output. Remove secrets before sharing code or logs."
+  ],
+  [
+    "Can I copy someone else’s project?|plagiarism originality",
+    "Write and understand your own solution. Credit any permitted resources and check the assignment’s originality requirements."
+  ],
+  [
+    "How do I apply for an internship?|registration",
+    "Visit codealpha.tech, check the current internship tracks and use the official application instructions."
+  ],
+  [
+    "How much is the fee?|payment cost",
+    "Check the current terms at codealpha.tech/terms and confirm the details with CodeAlpha. Do not send payment information in chat."
+  ],
+  [
+    "How do I use Askora?|help|hello|hi",
+    "Ask about internship tasks, submissions or GitHub. I search saved FAQs on this device first. For unmatched technical questions, Ask AI sends only that question to Cloudflare."
+  ]
+]
